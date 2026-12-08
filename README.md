@@ -10,6 +10,10 @@ This is a web client that helps a user visualize the metadata of a Cora system (
 
 `npm test`
 
+## Run eslint
+
+`npm run lint`
+
 ## Run dev server
 
 `npm start`
