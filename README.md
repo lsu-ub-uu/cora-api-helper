@@ -1,5 +1,7 @@
 # Cora API helper
 
+This is a web client that helps a user visualize the metadata of a Cora system (such as DiVA and Alvin), for the purpose of integrating with the Cora REST API.
+
 ## Install dev dependencies
 
 `npm install`
@@ -12,4 +14,4 @@
 
 `npm start`
 
-Use search param api-url to override Cora API URL during local development
+Use search param api-url to override Cora API URL during local development. (E.g http://localhost:8000?api-url=https://pre.diva-portal.org/rest)
