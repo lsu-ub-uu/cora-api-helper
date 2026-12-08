@@ -11,7 +11,7 @@
     "lint": "eslint . --ext .js --fix"
   },
   "author": "",
-  "license": "ISC",
+  "license": "GPL-3.0",
   "description": "A GUI that helps visualize Cora metadata for users of the REST API.",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
